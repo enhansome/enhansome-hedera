@@ -83,24 +83,24 @@ This section features open source projects in the [Hedera](https://www.hedera.co
 
 ### **Software Development Kits (SDKs)**
 
-* [JavaScript SDK](https://github.com/hiero-ledger/hiero-sdk-js) ⭐ 335 | 🐛 35 | 🌐 JavaScript | 📅 2026-11-27 - the official JavaScript SDK for interacting with Hedera.
-* [Java SDK](https://github.com/hiero-ledger/hiero-sdk-java) ⭐ 266 | 🐛 47 | 🌐 Java | 📅 2026-11-24 - the official Java SDK for interacting with Hedera.
-* [Go SDK](https://github.com/hiero-ledger/hiero-sdk-go) ⭐ 128 | 🐛 44 | 🌐 Go | 📅 2026-11-27 - the official Go SDK for interacting with Hedera.
+* [JavaScript SDK](https://github.com/hiero-ledger/hiero-sdk-js) ⭐ 334 | 🐛 35 | 🌐 JavaScript | 📅 2026-11-27 - the official JavaScript SDK for interacting with Hedera.
+* [Java SDK](https://github.com/hiero-ledger/hiero-sdk-java) ⭐ 265 | 🐛 47 | 🌐 Java | 📅 2026-11-24 - the official Java SDK for interacting with Hedera.
+* [Go SDK](https://github.com/hiero-ledger/hiero-sdk-go) ⭐ 128 | 🐛 45 | 🌐 Go | 📅 2026-11-27 - the official Go SDK for interacting with Hedera.
 * [Rust SDK](https://github.com/hashgraph/hedera-sdk-rust) ⭐ 58 | 🐛 90 | 🌐 Rust | 📅 2026-09-14 - the official Rust SDK for interacting with Hedera.
 * [C++ SDK](https://github.com/hiero-ledger/hiero-sdk-cpp) ⭐ 43 | 🐛 86 | 🌐 C++ | 📅 2026-10-12 - the official C++ SDK for interacting with Hedera.
 * [DiD SDK (JavaScript)](https://github.com/hashgraph/did-sdk-js) ⭐ 42 | 🐛 31 | 🌐 TypeScript | 📅 2026-07-15 - Javascript SDK for managing DID Documents & Verifiable Credentials.
 * [Swift SDK](https://github.com/hiero-ledger/hiero-sdk-swift) ⭐ 36 | 🐛 54 | 🌐 Swift | 📅 2026-09-10 - the official Swift SDK for interacting with Hedera.
 * [DiD SDK (Java)](https://github.com/hashgraph/did-sdk-java) ⭐ 36 | 🐛 10 | 🌐 Java | 📅 2024-06-01 - Java SDK for managing DID Documents & Verifiable Credentials.
 * [DiD Method](https://github.com/hashgraph/did-method) ⭐ 27 | 🐛 4 | 📅 2025-01-14 - This repository contains the Hedera DID method specification.
-* [SDK TCK](https://github.com/hiero-ledger/hiero-sdk-tck) ⭐ 23 | 🐛 163 | 🌐 TypeScript | 📅 2026-11-25 - A TCK (Technology Compatibility Kit) used to verify compliant implementations of a Hiero SDK.
+* [SDK TCK](https://github.com/hiero-ledger/hiero-sdk-tck) ⭐ 23 | 🐛 164 | 🌐 TypeScript | 📅 2026-11-25 - A TCK (Technology Compatibility Kit) used to verify compliant implementations of a Hiero SDK.
 * [NFT SDK](https://github.com/hashgraph/hedera-nft-sdk) ⭐ 12 | 🐛 10 | 🌐 TypeScript | 📅 2026-07-15 - Hedera NFT Utilities SDK for JavaScript
 * [Hedera Custodians Library](https://github.com/hashgraph/hedera-custodians-library) ⭐ 6 | 🐛 33 | 🌐 TypeScript | 📅 2026-05-08 - The hedera-custodians-library library is a Typescript utility designed to simplify custodial wallet management. It provides developers with tools to abstract complex aspects of custodial wallets, allowing them to focus on their application's core logic.
 * Python SDK - Work in progress.
 
 ### **Examples and Demos**
 
-* [HTS Demo](https://github.com/hashgraph/hedera-hts-demo) ⭐ 79 | 🐛 17 | 🌐 Vue | 📅 2025-01-14 - This demo is a user interface written in Javascript (Vue.JS) to illustrate the use of the Hedera Token Service.
-* [Hedera Smart Contract Starter](https://github.com/hashgraph/hedera-smart-contract-starter) ⭐ 42 | 🐛 2 | 🌐 TypeScript | 📅 2025-01-15 - This project provides a hands-on demonstration of using upgradeable smart contracts with OpenZeppelin's upgrades plugins in Hardhat. Specifically, it is a smart contract starter project that illustrates the use of both Proxies and Beacon Proxies.
+* [HTS Demo](https://github.com/hashgraph/hedera-hts-demo) ⭐ 78 | 🐛 17 | 🌐 Vue | 📅 2025-01-14 - This demo is a user interface written in Javascript (Vue.JS) to illustrate the use of the Hedera Token Service.
+* [Hedera Smart Contract Starter](https://github.com/hashgraph/hedera-smart-contract-starter) ⭐ 41 | 🐛 2 | 🌐 TypeScript | 📅 2025-01-15 - This project provides a hands-on demonstration of using upgradeable smart contracts with OpenZeppelin's upgrades plugins in Hardhat. Specifically, it is a smart contract starter project that illustrates the use of both Proxies and Beacon Proxies.
 * [HCS Chat application](https://github.com/hashgraph/hedera-hcs-chat-js) ⭐ 36 | 🐛 12 | 🌐 JavaScript | 📅 2025-01-14 - An example web app which demonstrates how you can use decentralized pub-sub messaging on the Hedera Consensus Service.
 * [Proof of Action microservice](https://github.com/hashgraph/hedera-proof-of-action-microservice) ⭐ 26 | 🐛 0 | 🌐 Java | 📅 2024-10-31 - The Hedera Proof of Action (HPoA) microservice aims to make it easy for organizations to build a capability to record and subsequently prove the existence of business events using the Hedera Consensus Service.
 * [Code snippets](https://github.com/hedera-dev/hedera-code-snippets) ⭐ 19 | 🐛 1 | 🌐 Solidity | 📅 2025-12-24 - Short, Self Contained, Correct Examples of code on Hedera.
@@ -160,7 +160,7 @@ This section features open source projects in the [Hedera](https://www.hedera.co
     * Token Balance Snapshot - Captures and filters the distribution of tokens across holders by the token amount and holding period.
 * DAO-as-a-service boilerplate - The starting point for developers building a DAO as a service on Hedera.
   * <https://github.com/hashgraph/hedera-accelerator-defi-dex> ⭐ 8 | 🐛 20 | 🌐 TypeScript | 📅 2026-07-15
-    * <https://github.com/hashgraph/hedera-accelerator-defi-dex-ui> ⭐ 15 | 🐛 24 | 🌐 TypeScript | 📅 2026-01-15
+    * <https://github.com/hashgraph/hedera-accelerator-defi-dex-ui> ⭐ 14 | 🐛 24 | 🌐 TypeScript | 📅 2026-01-15
 * RWA
   * [Asset Tokenization Studio](https://github.com/hashgraph/asset-tokenization-studio) ⭐ 34 | 🐛 86 | 🌐 TypeScript | 📅 2026-11-03 - Asset Tokenization Studio is a set of open-source smart contracts and SDK that makes it easy for asset issuers to manage bonds and equities in a regulatory-compliant manner with additional on-chain visibility on the Hedera network.
 * DeFi

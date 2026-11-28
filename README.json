@@ -21,7 +21,7 @@
                 "open_issues": 35,
                 "owner": "hiero-ledger",
                 "repo": "hiero-sdk-js",
-                "stars": 335,
+                "stars": 334,
                 "topics": [
                   "blockchain",
                   "distributed-ledger-technology",
@@ -57,7 +57,7 @@
                 "open_issues": 47,
                 "owner": "hiero-ledger",
                 "repo": "hiero-sdk-java",
-                "stars": 266,
+                "stars": 265,
                 "topics": [
                   "distributed-ledger-technology",
                   "hacktoberfest",
@@ -83,7 +83,7 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T12:15:35Z",
-                "open_issues": 44,
+                "open_issues": 45,
                 "owner": "hiero-ledger",
                 "repo": "hiero-sdk-go",
                 "stars": 128,
@@ -283,7 +283,7 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T13:43:03Z",
-                "open_issues": 163,
+                "open_issues": 164,
                 "owner": "hiero-ledger",
                 "repo": "hiero-sdk-tck",
                 "stars": 23,
@@ -362,7 +362,7 @@
                 "open_issues": 17,
                 "owner": "hashgraph",
                 "repo": "hedera-hts-demo",
-                "stars": 79,
+                "stars": 78,
                 "topics": [
                   "hacktoberfest",
                   "hedera",
@@ -389,7 +389,7 @@
                 "open_issues": 2,
                 "owner": "hashgraph",
                 "repo": "hedera-smart-contract-starter",
-                "stars": 42,
+                "stars": 41,
                 "topics": [
                   "hacktoberfest"
                 ]
@@ -1242,7 +1242,7 @@
                         "open_issues": 24,
                         "owner": "hashgraph",
                         "repo": "hedera-accelerator-defi-dex-ui",
-                        "stars": 15,
+                        "stars": 14,
                         "topics": [
                           "dao",
                           "decentralized-autonomus-organization",
@@ -1344,7 +1344,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:27:28.801Z",
+    "last_updated": "2026-11-28T22:43:21.519Z",
     "original_repository_info": {
       "archived": false,
       "description": "Hedera is an open-source, layer 1, EVM-compatible blockchain network. It supports smart contracts just like Ethereum does, and also offers several additional native services. The network is governed by leading organizations around the world.",
