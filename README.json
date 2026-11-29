@@ -21,7 +21,7 @@
                 "open_issues": 35,
                 "owner": "hiero-ledger",
                 "repo": "hiero-sdk-js",
-                "stars": 334,
+                "stars": 335,
                 "topics": [
                   "blockchain",
                   "distributed-ledger-technology",
@@ -362,7 +362,7 @@
                 "open_issues": 17,
                 "owner": "hashgraph",
                 "repo": "hedera-hts-demo",
-                "stars": 78,
+                "stars": 79,
                 "topics": [
                   "hacktoberfest",
                   "hedera",
@@ -389,7 +389,7 @@
                 "open_issues": 2,
                 "owner": "hashgraph",
                 "repo": "hedera-smart-contract-starter",
-                "stars": 41,
+                "stars": 42,
                 "topics": [
                   "hacktoberfest"
                 ]
@@ -946,8 +946,8 @@
                 "id": 751097461,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T16:50:28Z",
-                "open_issues": 147,
+                "last_commit": "2026-11-29T20:07:16Z",
+                "open_issues": 143,
                 "owner": "hiero-ledger",
                 "repo": "solo",
                 "stars": 45,
@@ -969,8 +969,8 @@
                 "id": 204660118,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-13T16:07:31Z",
-                "open_issues": 92,
+                "last_commit": "2026-11-29T11:07:51Z",
+                "open_issues": 91,
                 "owner": "hiero-ledger",
                 "repo": "hiero-cli",
                 "stars": 45,
@@ -1344,7 +1344,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:43:21.519Z",
+    "last_updated": "2026-11-29T23:03:22.512Z",
     "original_repository_info": {
       "archived": false,
       "description": "Hedera is an open-source, layer 1, EVM-compatible blockchain network. It supports smart contracts just like Ethereum does, and also offers several additional native services. The network is governed by leading organizations around the world.",
